@@ -173,6 +173,7 @@
 | 项目 | Stars | 说明 |
 |------|-------|------|
 | [sgl-project/SpecForge](https://github.com/sgl-project/SpecForge) | ⭐ 1.1k+ | 训练 EAGLE/EAGLE3 投机解码模型并对接 SGLang serving |
+| [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) | ⭐ 0 | SGLang CUDA 插件，重放 DFlash2 已接受前缀并重建 GDN 状态 |
 | [NVIDIA/TransformerEngine](https://github.com/NVIDIA/TransformerEngine) | ⭐ 3.4k+ | Python/CUDA，NVIDIA 官方，FP8/FP4 训练加速，Hopper/Blackwell 混精 |
 | [linkedin/Liger-Kernel](https://github.com/linkedin/Liger-Kernel) | ⭐ 6.5k+ | LinkedIn 出品，训练用 Triton kernel (RMSNorm/RoPE/SwiGLU 等融合) |
 
