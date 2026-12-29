@@ -105,6 +105,7 @@
 | [llama.cpp](https://github.com/ggerganov/llama.cpp) | ⭐ 70k+ | 本地推理、资源受限环境 |
 | [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | ⭐ 8k+ | NVIDIA 生态最优性能 |
 | [Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) | ⭐ 2k+ | LLM 推理全景图（论文/框架/技术） |
+| [pascal-mt-sm61](https://github.com/omnidocai/pascal-mt-sm61) | ⭐ new | 面向 Pascal `sm_61`（P102-100/P40/GTX 1060–1080 Ti）的 DP4A INT8 翻译推理引擎：`Hy-MT3-1.8B` `7,313 tok/s`、`Index-Translate-2B`（Gated DeltaNet）`7,097 tok/s`，0B 寄存器溢出，含 OpenAI 兼容动态批处理服务（`MIT-NC` 非商用预编译） |
 
 ### CV 推理
 
